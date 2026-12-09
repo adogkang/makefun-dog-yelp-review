@@ -8,7 +8,7 @@ import os
 
 # Joint draft, pooled candidates: a dog's priorities first (smells,
 # treats), the star rating as part of the joke, and the thermometer
-# as the closing punchline.
+# as the closing punchline. Final check: 144 of 200 chars, one line.
 RATING = "2 stars for the vet: "
 GOOD = "great smells, kind hands, treats BEFORE the betrayal - "
 PUNCHLINE = "but they keep putting the thermometer where my dignity used to live."
