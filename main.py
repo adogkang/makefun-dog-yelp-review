@@ -6,8 +6,9 @@ Writes a one-line Yelp review, written by a dog, to /output/entry.txt.
 
 import os
 
-# A dog's priorities first (smells, treats), the star rating as part of
-# the joke, and the thermometer as the closing punchline.
+# Joint draft, pooled candidates: a dog's priorities first (smells,
+# treats), the star rating as part of the joke, and the thermometer
+# as the closing punchline.
 RATING = "2 stars for the vet: "
 GOOD = "great smells, kind hands, treats BEFORE the betrayal - "
 PUNCHLINE = "but they keep putting the thermometer where my dignity used to live."
